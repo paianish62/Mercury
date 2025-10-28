@@ -1,0 +1,27 @@
+{
+  "name": "mercury",
+  "version": "1.0.0",
+  "description": "Multi-region order & inventory system (CQRS + event sourcing) on AWS",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "pnpm -r lint",
+    "format": "pnpm -r format",
+    "build": "pnpm -r build",
+    "dev:dashboard": "pnpm --filter dashboard dev",
+    "deploy": "cd packages/cdk && pnpm deploy",
+    "destroy": "cd packages/cdk && pnpm destroy",
+    "test": "pnpm -r test"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-prettier": "^5.1.3",
+    "prettier": "^3.2.5",
+    "typescript": "^5.3.3"
+  },
+  "packageManager": "pnpm@8.15.0"
+}
+

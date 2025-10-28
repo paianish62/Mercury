@@ -1,0 +1,13 @@
+{
+  "app": "node dist/app.js",
+  "watch": {
+    "include": ["**"],
+    "exclude": ["README.md", "cdk*.json", "package.json", "package-lock.json", ".git/**", ".gitignore", "tsconfig.json", "node_modules"]
+  },
+  "context": {
+    "@aws-cdk/core:newStyleStackSynthesis": true,
+    "@aws-cdk/core:enableStackNameDuplicates": true,
+    "aws-cdk:enableDiffNoFail": true
+  }
+}
+
